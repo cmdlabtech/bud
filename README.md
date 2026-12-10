@@ -1,5 +1,8 @@
 # BUD — Bots Up Display
 
+> [!IMPORTANT]
+> **BUD is being retired.** BUD's hosted forwarder will stop on January 8, 2027. After that date, sending tasks from the glasses through BUD will no longer work. Even Realities now offers built-in support for connecting Grok Bot and other agents to Even G2 through Even AI's Agent configuration ([Even AI help article](https://support.evenrealities.com/hc/en-us/articles/14274515708559-Even-AI)). This repository will remain available as a public archive.
+
 [![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://cmdlab.tech/donate)
 
 **BUD (Bots Up Display)** lets you talk to your Grok Bots from Even G2 glasses (touchpads or R1 ring):
